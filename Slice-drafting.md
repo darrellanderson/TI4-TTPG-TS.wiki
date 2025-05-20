@@ -13,3 +13,11 @@ Also home plus 5 systems, but launching askew into your neighbor's space.
 ## Nucleus draft
 
 McStevo's draft, home plus 3 systems along with the fixed inner systems.
+
+## Bag draft
+
+5 tile slice draft, but get your tiles in a box in your player area.
+
+# Prebuilt map
+
+Right click the table to open the map tool, "use premade map..."
