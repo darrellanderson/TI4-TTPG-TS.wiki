@@ -1,6 +1,6 @@
 Welcome to the TI4-TTPG-TS wiki!
 
-This revamp of the TI4 TTPG mod tries to improve player, streamer, viewer, and the homebrew experience.
+This revamp of the TI4 TTPG mod tries to improve player, streamer, viewer, and the homebrew experience.  It is a 100% from-scratch rewrite, leveraging numerous TTPG features that have been added over time.
 
 First off, everything including the "top side" player areas all face the same direction, with more extra space available to each player.  This means no more odd rotations and wild camera swings to see things.
 
