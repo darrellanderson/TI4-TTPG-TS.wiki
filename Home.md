@@ -10,8 +10,7 @@ The "savant" that used to contain all the buttons and options is no longer on th
 
 ## Neutral units
 
-These are the rust-colored units below the combat arena tile.
-For use with Dane's geek madness "Minor Factions" scenario card.  If you roll combat in a system with neutral units they will roll back at you automatically.
+These are the rust-colored units below the combat arena tile, for use with Dane's geek madness "Minor Factions" scenario card.  If you roll combat in a system with neutral units they will roll back at you automatically.
 
 ## Help
 
