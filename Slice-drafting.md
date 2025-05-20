@@ -12,7 +12,7 @@ Also home plus 5 systems, but launching askew into your neighbor's space.
 
 ## Nucleus draft
 
-McStevo's draft, home plus 3 systems along with the fixed inner systems.
+McStevo's & Meme Philosopher's draft, home plus 3 systems along with the fixed inner systems.
 
 ## Bag draft
 
