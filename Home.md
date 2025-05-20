@@ -1,1 +1,9 @@
 Welcome to the TI4-TTPG-TS wiki!
+
+This revamp of the TI4 TTPG mod tries to improve player, streamer, viewer, and the homebrew experience.
+
+First off, everything including the "top side" player areas all face the same direction.  This means no more odd rotations and wild camera swings to see things.
+
+All the player mats have space for more items, and each player gets a set of random open spots at the top of their player area for whatever they like (strategy cards, for sale, etc).
+
+The "savant" that used to contain all the buttons and options is no longer on the table, replaced by right clicking the table to access features.  Most features appear on-screen, with the option to warp to the player area (for instance if a player wants to zoom in more than their screen size allows).  Clicking most zoom-worthy elements shows a larger version.
