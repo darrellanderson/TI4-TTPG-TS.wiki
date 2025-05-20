@@ -1,0 +1,1 @@
+When a player activates a system with units in it, the combat window will appear for the activating player and players with units in the system.  If other players want to participate in combat (for instance, PDS2), they can click the table and "*Toggle combat".
